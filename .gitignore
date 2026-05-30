@@ -1,9 +1,5 @@
 vae-env/
 
-data/
-
-models/
-
 __pycache__/
 
 .env
