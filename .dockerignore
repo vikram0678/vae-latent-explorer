@@ -1,0 +1,16 @@
+vae-env/
+
+data/
+
+models/
+
+results/
+
+.git/
+.gitignore
+
+__pycache__/
+
+
+.env
+.env.example
